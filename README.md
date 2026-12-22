@@ -23,4 +23,4 @@ The phases, tasks and dependencies are in [docs/tasks-to-finish.md](docs/tasks-t
 
 - [FMCW-Radar-MATLAB-Pipeline](https://github.com/amnxlab/FMCW-Radar-MATLAB-Pipeline): the single-chain FMCW processing pipeline.
 
-Author: Ahmed Amin · [linkedin.com/in/amnlab](https://www.linkedin.com/in/amnlab/)
+Author: Ahmed Amin · [linkedin.com/in/amnxlab](https://www.linkedin.com/in/amnxlab/)
